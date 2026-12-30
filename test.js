@@ -1,4 +1,5 @@
 let x = 11;
 console.log(x);
-let a;
+let a = 10;
+
 
